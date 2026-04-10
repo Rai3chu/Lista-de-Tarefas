@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #b2def8;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.container{
+    background: #000;
+    width: 100%;
+    max-width: 900px;
+    height: 800px;
+    display: grid;
+    grid-template-areas: 
+    "titulo titulo"
+    "tarefas acoes";
+    gap: 10px;
+    border-radius: 13px;
+    padding: 10px;
+}
+
+
+.titulo{
+    grid-area: titulo;
+    background-color: #fff;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+
+
+#tarefas{
+    grid-area: tarefas;
+    background-color: #eef9fa;
+    min-height: 650px;
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 22px;
+}
+
+
+.acoes{
+    grid-area: acoes;
+    background-color: #fff;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 60px;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+
+.botao{
+    background-color: rgb(25, 131, 230);
+    height: 80px;
+    width: 100%;
+    max-width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: aliceblue;
+    cursor: pointer;
+}
+
